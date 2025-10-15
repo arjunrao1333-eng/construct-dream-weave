@@ -93,7 +93,7 @@ const Index = () => {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background">
       <div className="text-center">
-        <h1 className="mb-8 text-4xl font-bold">T-Rex Runner</h1>
+        <h1 className="mb-8 text-4xl font-bold">R-Tex Runner</h1>
         <div className="mx-auto mb-4 text-2xl font-bold">Score: {score}</div>
         
         <div 
